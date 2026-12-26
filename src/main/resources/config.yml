@@ -1,0 +1,10 @@
+# Whether to cap mace damage at a maximum value
+max-mace-damage-enabled: false
+
+# Maximum damage a mace can deal (in half-hearts, so 34 = 17 full hearts)
+# Only applies when max-mace-damage-enabled is true
+max-mace-damage: 34.0
+
+# Whether to prevent autocrafters (crafter blocks) from crafting maces
+# Stops players from bypassing the custom recipe via autocrafter automation
+block-autocrafter-mace: true
